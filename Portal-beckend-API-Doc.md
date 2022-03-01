@@ -15,6 +15,7 @@ baseUrl : You can customize your own server baseUrl
 
 |Param|Optional|Type|Tips|
 |:----|:----|:----|:----|
+|type|NO|int|0:all,1:license,2:Data-Specific-License,3:DataSource Terms of Use|
 |pageNum|NO|int|The page number requested|
 |pageSize|NO|int|The total number of the pages|
 
