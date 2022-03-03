@@ -123,8 +123,45 @@ baseUrl : You can customize your own server baseUrl
 }
  
 ```
+## 2.4 Search basic info of dataset license by Name
 
-## 2.4 Get data info of dataset license by ID
+**Request URL：** 
+
+* `http://{baseUrl:Port}}/api/v1/search_license_basic_by_name`
+**Request Method：**
+
+* GET application/json
+**Request Params：**
+
+|Param|Optional|Type|Tips|
+|:----|:----|:----|:----|
+|name|NO|int|license名称|
+
+**Request Cases**
+
+```plain
+{
+	"name":"MIT License"
+}
+```
+
+**Return Cases**
+
+```plain
+ {
+    "data": {
+        "id": 1,
+        "license_name": "MIT License",
+        "license_type": "License",
+        "osi_approved": "Yes",
+        "short_identifier": "MIT"
+    },
+    "status": "success"
+}
+ 
+```
+
+## 2.5 Get data info of dataset license by ID
 
 **Request URL：** 
 
@@ -192,7 +229,7 @@ baseUrl : You can customize your own server baseUrl
 
 ## 
 
-## 2.5 Get model info of dataset license by ID
+## 2.6 Get model info of dataset license by ID
 
 **Request URL：** 
 
@@ -258,7 +295,7 @@ baseUrl : You can customize your own server baseUrl
  
 ```
 
-## 2.6 Get other info of dataset license by ID
+## 2.7 Get other info of dataset license by ID
 
 **Request URL：** 
 
@@ -310,7 +347,7 @@ baseUrl : You can customize your own server baseUrl
  
 ```
 
-## 2.7 Add license info
+## 2.8 Add license info
 
 **Request URL：** 
 
@@ -487,7 +524,47 @@ baseUrl : You can customize your own server baseUrl
  
 ```
 
-## 3.4 Add Dataset metadata
+## 3.4 Search metadata of dataset license by Name
+
+**Request URL：** 
+
+* `http://{baseUrl:Port}}/api/v1/search_dataset_by_name`
+**Request Method：**
+
+* GET application/json
+**Request Params：**
+
+|Param|Optional|Type|Tips|
+|:----|:----|:----|:----|
+|name|NO|text|dataset_name|
+
+**Request Cases**
+
+```plain
+{
+	"name":"FFHQ"
+}
+```
+
+**Return Cases**
+
+```plain
+  {
+    "data":[
+    {
+      "id" : 1，
+      “dataset_name”:"FFHQ",
+      "dataset_license":"MIT"
+      "dataset_license_from":xxxxxx
+      xxxxxx
+    }
+  }
+  }
+ 
+```
+
+
+## 3.5 Add Dataset metadata
 
 **Request URL：** 
 
