@@ -136,6 +136,7 @@ baseUrl : You can customize your own server baseUrl
 |Param|Optional|Type|Tips|
 |:----|:----|:----|:----|
 |name|NO|int|license名称|
+|type|NO|int|0:all,1:license,2:Data-Specific-License,3:DataSource Terms of Use|
 
 **Request Cases**
 
