@@ -18,6 +18,7 @@ baseUrl : You can customize your own server baseUrl
 |type|NO|int|0:all,1:license,2:Data-Specific-License,3:DataSource Terms of Use|
 |pageNum|NO|int|The page number requested|
 |pageSize|NO|int|The total number of the pages|
+|token|NO|string|access token|
 
 **Request Cases**
 
@@ -62,6 +63,7 @@ baseUrl : You can customize your own server baseUrl
 |Param|Optional|Type|Tips|
 |:----|:----|:----|:----|
 |id|NO|int|id|
+|token|NO|string|access token|
 
 **Request Cases**
 
@@ -99,6 +101,7 @@ baseUrl : You can customize your own server baseUrl
 |Param|Optional|Type|Tips|
 |:----|:----|:----|:----|
 |name|NO|int|license名称|
+|token|NO|string|access token|
 
 **Request Cases**
 
@@ -137,6 +140,7 @@ baseUrl : You can customize your own server baseUrl
 |:----|:----|:----|:----|
 |name|NO|int|license名称|
 |type|NO|int|0:all,1:license,2:Data-Specific-License,3:DataSource Terms of Use|
+|token|NO|string|access token|
 
 **Request Cases**
 
@@ -175,6 +179,7 @@ baseUrl : You can customize your own server baseUrl
 |Param|Optional|Type|Tips|
 |:----|:----|:----|:----|
 |id|NO|int|license_id|
+|token|NO|string|access token|
 
 **Request Cases**
 
@@ -243,6 +248,7 @@ baseUrl : You can customize your own server baseUrl
 |Param|Optional|Type|Tips|
 |:----|:----|:----|:----|
 |id|NO|int|license_id|
+|token|NO|string|access token|
 
 **Request Cases**
 
@@ -309,6 +315,7 @@ baseUrl : You can customize your own server baseUrl
 |Param|Optional|Type|Tips|
 |:----|:----|:----|:----|
 |id|NO|int|license_id|
+|token|NO|string|access token|
 
 **Request Cases**
 
@@ -362,6 +369,7 @@ baseUrl : You can customize your own server baseUrl
 |Param|Optional|Type|Tips|
 |:----|:----|:----|:----|
 |data|NO|json|dataset_name|
+|token|NO|string|access token|
 
 **Request Cases**
 
@@ -412,8 +420,9 @@ baseUrl : You can customize your own server baseUrl
 
 |Param|Optional|Type|Tips|
 |:----|:----|:----|:----|
-|pageNum|NO|int|当前在第几页|
-|pageSize|NO|int|每页输出多少条记录|
+|pageNum|NO|int|The page will be displayed|
+|pageSize|NO|int|how many items in one page|
+|token|NO|string|access token|
 
 **Request Cases**
 
@@ -461,6 +470,7 @@ baseUrl : You can customize your own server baseUrl
 |Param|Optional|Type|Tips|
 |:----|:----|:----|:----|
 |id|NO|int|dataset_id|
+|token|NO|string|access token|
 
 **Request Cases**
 
@@ -499,6 +509,7 @@ baseUrl : You can customize your own server baseUrl
 |Param|Optional|Type|Tips|
 |:----|:----|:----|:----|
 |name|NO|text|dataset_name|
+|token|NO|string|access token|
 
 **Request Cases**
 
@@ -538,6 +549,7 @@ baseUrl : You can customize your own server baseUrl
 |Param|Optional|Type|Tips|
 |:----|:----|:----|:----|
 |name|NO|text|dataset_name|
+|token|NO|string|access token|
 
 **Request Cases**
 
@@ -579,6 +591,7 @@ baseUrl : You can customize your own server baseUrl
 |Param|Optional|Type|Tips|
 |:----|:----|:----|:----|
 |data|NO|json|dataset_name|
+|token|NO|string|access token|
 
 **Request Cases**
 
