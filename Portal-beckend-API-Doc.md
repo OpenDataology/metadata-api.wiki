@@ -100,7 +100,7 @@ baseUrl : You can customize your own server baseUrl
 
 |Param|Optional|Type|Tips|
 |:----|:----|:----|:----|
-|name|NO|int|license名称|
+|name|NO|int|license name|
 |token|NO|string|access token|
 
 **Request Cases**
@@ -138,7 +138,7 @@ baseUrl : You can customize your own server baseUrl
 
 |Param|Optional|Type|Tips|
 |:----|:----|:----|:----|
-|name|NO|int|license名称|
+|name|NO|int|license name|
 |type|NO|int|0:all,1:license,2:Data-Specific-License,3:DataSource Terms of Use|
 |token|NO|string|access token|
 
