@@ -428,7 +428,7 @@ baseUrl : You can customize your own server baseUrl
 
 ```plain
 {
-	"pageNum":2，
+    "pageNum":2，
     "pageSize":1
 }
 ```
@@ -476,7 +476,7 @@ baseUrl : You can customize your own server baseUrl
 
 ```plain
 {
-	"id":1
+    "id":1
 }
 ```
 
@@ -576,8 +576,79 @@ baseUrl : You can customize your own server baseUrl
  
 ```
 
+## 3.5 Get index of dataset license
 
-## 3.5 Add Dataset metadata
+**Request URL：** 
+
+* `http://{baseUrl:Port}}/api/v1/get_license_index`
+**Request Method：**
+
+* GET application/json
+**Request Params：**
+
+|Param|Optional|Type|Tips|
+|:----|:----|:----|:----|
+|token|NO|string|access token|
+|type|NO|int|0:all,1:license,2:Data-Specific-License,3:DataSource Terms of Use|
+
+**Request Cases**
+
+```plain
+{
+}
+```
+
+**Return Cases**
+
+```plain
+  {
+    "data":[
+    {
+      "id" : 1，
+      “license_name”:"MIT",
+    }
+  }
+  }
+ 
+```
+
+## 3.6 Get index of dataset
+
+**Request URL：** 
+
+* `http://{baseUrl:Port}}/api/v1/get_dataset_index`
+**Request Method：**
+
+* GET application/json
+**Request Params：**
+
+|Param|Optional|Type|Tips|
+|:----|:----|:----|:----|
+|token|NO|string|access token|
+
+**Request Cases**
+
+```plain
+{
+}
+```
+
+**Return Cases**
+
+```plain
+  {
+    "data":[
+    {
+      "id" : 1，
+      “dataset_name”:"FFHQ",
+    }
+  }
+  }
+ 
+```
+
+
+## 3.7 Add Dataset metadata
 
 **Request URL：** 
 
