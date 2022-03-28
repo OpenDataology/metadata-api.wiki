@@ -15,7 +15,7 @@ baseUrl : You can customize your own server baseUrl
 
 |Param|Optional|Type|Tips|
 |:----|:----|:----|:----|
-|type|NO|int|0:all,1:license,2:Data-Specific-License,3:DataSource Terms of Use|
+|type|NO|int|0:all,1:Data License,2:Data-Specific License,3:DataSource Terms of Use|
 |pageNum|NO|int|The page number requested|
 |pageSize|NO|int|The total number of the pages|
 |token|NO|string|access token|
@@ -139,7 +139,7 @@ baseUrl : You can customize your own server baseUrl
 |Param|Optional|Type|Tips|
 |:----|:----|:----|:----|
 |name|NO|int|license name|
-|type|NO|int|0:all,1:license,2:Data-Specific-License,3:DataSource Terms of Use|
+|type|NO|int|0:all,1:Data License,2:Data-Specific License,3:DataSource Terms of Use|
 |token|NO|string|access token|
 
 **Request Cases**
